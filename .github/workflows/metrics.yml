@@ -2,7 +2,7 @@ name: Metrics
 
 on:
   schedule: [{ cron: "0 0 * * *" }]   # daily, 5:30 AM IST
-  workflow_dispatch:                   # run it by hand from the Actions tab
+  workflow_dispatch:
   push: { branches: ["main"] }
 
 jobs:
@@ -16,8 +16,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
           config_timezone: Asia/Kolkata
-          base: header, activity, community, repositories
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_languages: yes
-          plugin_languages_limit: 6
+          base: ""                          # no header, stats or repo lists
+          plugin_isocalendar: yes           # just the 3D contribution calendar
+          plugin_isocalendar_duration: half-year
