@@ -1,0 +1,19 @@
+name: Update latest Medium posts
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # daily, 9:00 AM IST
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://medium.com/feed/@vedant11734"
+          max_post_count: 4
