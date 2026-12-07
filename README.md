@@ -1,40 +1,33 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Vedant+Pandhare;AI+Enthusiast+%26;Machine+Learning+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Vedant+Pandhare;AI+Engineer;LLMs+%C2%B7+RAG+%C2%B7+Agentic+AI;Research+%2B+Engineering" alt="Typing SVG" />
 
-### *Transforming ideas into intelligent solutions through code*
+### 
 
 <p align="center">
-  <a href="mailto:vedant11734@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/vedant-pandhare/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@vedant11734">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://vedant.sparkstudio.co.in/">
-    <img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
+  <a href="https://vedant.sparkstudio.co.in/"><img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/vedant-pandhare/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@vedant11734"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://orcid.org/0009-0003-4503-8256"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="mailto:vedant11734@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
 </div>
 
 ---
 
-## 🎯 About Me
-<img align="right" alt="Coding" width="250" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+##  About Me
 
 ```python
 class VedantPandhare:
     def __init__(self):
-        self.name       = "Vedant Pandhare"
-        self.role       = "AI Engineer"
-        self.location   = "India 🇮🇳"
-        self.languages  = ["Python", "C++", "JavaScript", "R"]
-        self.interests  = ["Computer Vision", "NLP", "LLMs", "RAG"]
-        self.currently  = "Building AI-driven real-world apps"
+        self.role      = "AI Engineer"
+        self.based_in  = "Pune, India 🇮🇳"
+        self.education = "B.Tech, AI & Data Science"
+        self.works_on  = ["LLMs", "RAG", "AI Agents", "LLM Inference"]
+        self.research  = ["LLM efficiency", "Multilingual NLP", "Agent security"]
+        self.writes_at = "Towards AI"
+        self.fuel      = "☕ + curiosity"
 
     def say_hi(self):
         print("Thanks for visiting! Let's build something amazing.")
@@ -43,138 +36,216 @@ me = VedantPandhare()
 me.say_hi()
 ```
 
-<br clear="right"/>
+---
+
+##  Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Capgent](https://github.com/piyushdhoka/Capgent)** | CAPTCHA in reverse: lets verified AI agents in using byte-level challenges and cryptographic proof tokens · *IEEE ICUIS 2026* | TypeScript · Cryptography |
+| **[GradeU](https://github.com/piyushdhoka/GradeU)** | Personalized AI learning platform with structured theory and hands-on labs | TypeScript · AI |
+| **[Depth-Pruned SLM Recovery](https://github.com/piyushdhoka/depth-pruned-slm-recovery)** | What breaks when Transformer blocks are removed from small LLMs, and what healing brings back | PyTorch · Transformers · LoRA |
+| **[Language-Balanced Depth Pruning](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs)** | Does English-calibrated pruning hurt Hindi and Marathi? Multilingual block-influence pruning | PyTorch · Transformers |
+| **[Temporal Graph Model](https://github.com/VedantPandhare/Temporal-graph-model)** | Temporal graph network with per-node memory for evolving graphs | PyTorch |
 
 ---
 
-## Publications
+##  Publications
 
-### 📄 Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models
+#### What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models
+<sub>arXiv 2026 · Corresponding author</sub>
 
-**LLM Compression · Multilingual NLP · Transformer Pruning · Model Efficiency · Block Influence**
+<details>
+<summary>Read summary</summary>
+<br/>
 
-**arXiv Preprint — 2026**  
+Depth pruning makes small LLMs faster and cheaper by removing whole Transformer blocks, but what does it actually break?
 
-- Investigates how the **language used for calibration affects Block Influence (BI)-based depth pruning** in multilingual language models.
-- Evaluated **Qwen2.5-1.5B-Instruct, Llama-3.2-1B, and Gemma-2-2B** across English, Hindi, Marathi, and Tamil.
-- Found that late Transformer blocks show **20.7–55.5% higher Block Influence for Hindi, Marathi, and Tamil than for English**, showing that English-only calibration can underestimate the importance of late layers.
-- Despite high English-to-target ranking correlations, the actual sets of blocks selected for pruning can still differ substantially.
-- Evaluated **equal-budget language-balanced calibration** over English, Hindi, and Marathi, while keeping Tamil held out to test cross-script transfer.
-- Results show improvements for **Qwen and Gemma** in several pruning settings, while **Llama provides an important counterexample**, showing that multilingual balancing is not universally robust.
-- The work highlights that **calibration language should be treated as part of the pruning algorithm itself**, rather than as an incidental implementation choice.
+- Pruned and healed **four instruction-tuned models (1.2–1.7B parameters)** and tracked **six capabilities**: structured output, function calling, instruction following, math, safety refusal and knowledge
+- **Function calling and math collapse in every model**, and the order in which capabilities fail is highly consistent across model families
+- *How* you heal matters: low-rank adapters on all blocks beat full fine-tuning of the last three blocks by **up to 0.18 mean retention**
+- A budget planner driven by short pilot runs helps the weakest capability on some models, but simply healing longer with uniform training matches or beats it once pilot cost is counted
 
-🔗 **arXiv:** [2610.21383](https://arxiv.org/abs/2610.21383)
+📎 [arXiv:2611.00877](https://arxiv.org/abs/2611.00877) · [Code](https://github.com/piyushdhoka/depth-pruned-slm-recovery)
+</details>
+
+#### Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models
+<sub>arXiv 2026 · First author</sub>
+
+<details>
+<summary>Read summary</summary>
+<br/>
+
+Pruning methods pick which layers to drop using a small "calibration" dataset, almost always in English. This paper asks what that does to other languages.
+
+- Evaluated **Qwen2.5-1.5B-Instruct, Llama-3.2-1B and Gemma-2-2B** on English, Hindi, Marathi and Tamil
+- Late Transformer blocks show **20.7–55.5% higher Block Influence** for Hindi, Marathi and Tamil than for English, so English-only calibration undervalues them
+- High rank correlation between languages still hides large differences in *which* blocks actually get pruned
+- Language-balanced calibration (English + Hindi + Marathi, with Tamil held out) reduces damage for Qwen and Gemma, but **Llama is a counterexample**
+- Takeaway: calibration language is part of the pruning algorithm and must be validated per architecture and pruning budget
+
+📎 [arXiv:2610.21383](https://arxiv.org/abs/2610.21383) · [Code](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs)
+</details>
+
+#### Reverse-CAPTCHA Verification for Autonomous AI Agents: A Byte-Level Challenge Approach with Cryptographic Proof Tokens
+<sub>ICUIS 2026 · IEEE · Presented, publication pending</sub>
+
+<details>
+<summary>Read summary</summary>
+<br/>
+
+CAPTCHAs were built to keep bots out. As autonomous AI agents start browsing and calling APIs for people, services need the opposite: a way to let *trusted* agents in.
+
+- Proposes a **reverse-CAPTCHA**: byte-level challenges built for AI agents to solve
+- Agents that pass receive **cryptographic proof tokens** that services can verify on later requests
+- Implemented as **[Capgent](https://github.com/piyushdhoka/Capgent)**
+<!-- Add 1–2 results: verification latency, attack resistance, etc. -->
+
+📎 6th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS 2026)
+</details>
+
+#### Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services
+<sub>ICUIS 2026 · IEEE · Presented, publication pending</sub>
+
+<details>
+<summary>Read summary</summary>
+<br/>
+
+Running forensic tools on a compromised server can change the very evidence you are trying to collect.
+
+- Runs forensic tooling **remotely over NFS**, so nothing is installed on or written to the compromised host
+- Stores collected evidence in **WORM (write-once, read-many) storage** to keep it tamper-proof
+- Designed for incident response on **enterprise web services**
+<!-- These bullets are written from the title; check them against the paper and add 1–2 results -->
+
+📎 6th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS 2026)
+</details>
+
+#### Automated Detection of Disc Degeneration in X-ray Images Using Deep Learning CNNs
+<sub>ICAISI-25 · Peer-reviewed</sub>
+
+<details>
+<summary>Read summary</summary>
+<br/>
+
+Reading spinal X-rays for disc degeneration is slow and subjective.
+
+- Built a CNN pipeline that detects and classifies intervertebral disc degeneration, including **disc-space narrowing and osteophyte formation**
+- Trained and evaluated on **10,075 annotated spinal X-ray images** (CNN · YOLOv8 · OpenCV)
+- Aims at faster, more consistent radiographic assessment
+
+📎 [DOI: 10.1201/9781003654049-50](https://doi.org/10.1201/9781003654049-50)
+</details>
+
+#### Document Summarizer: A Machine Learning Approach to PDF Summarization
+<sub>ICSIAIML-25 · Atlantis Press · Peer-reviewed</sub>
+
+<details>
+<summary>Read summary</summary>
+<br/>
+
+Long PDFs take too long to read in law, research and business.
+
+- Hybrid pipeline: **K-Means clustering over Sentence-Transformer embeddings** picks representative sentences, then abstractive summarization rewrites them
+- Cuts document length by **~70%** while keeping the key meaning
+
+📎 [DOI: 10.2991/978-94-6463-948-3_50](https://doi.org/10.2991/978-94-6463-948-3_50)
+</details>
 
 ---
-### Automated Detection of Disc Degeneration in X-ray Images Using Deep Learning CNNs
 
-**Deep Learning · CNN · YOLOv8 · OpenCV · Medical Imaging**
+##  Experience
 
-* Developed a deep learning pipeline to detect and classify intervertebral disc degeneration across multiple disease categories.
-*  The study explores the use of **Convolutional Neural Networks (CNNs)** to identify radiographic patterns associated with disc degeneration, including disc-space narrowing and osteophyte formation.
-* Trained and evaluated models on **10,075 annotated spinal X-ray images** for automated medical image analysis.
-* By leveraging automated medical image analysis, the work investigates how deep learning can assist in detecting degenerative changes and provide a more efficient and consistent approach to radiographic assessment.
-* **Peer-reviewed research presented at ICAISI-25 International Conference.**
+###  The Strelema · AI Intern
+<sub>Jul 2026 – Present · Pune · On-site</sub>
 
-🔗 **DOI:** [10.1201/9781003654049-50](https://doi.org/10.1201/9781003654049-50)
+- Built a **GraphRAG** pipeline that combines a knowledge graph with vector retrieval to map multi-entity relationships for sentiment and political analysis
+- Created an **LLM evaluation and benchmarking** pipeline for AI calling systems, with validation metrics and regression tests
+- Shipped a **RAG chatbot** over real-time news, monitored with **Langfuse** for retrieval and LLM quality
 
----
+###  Wilo Group · AI Intern
+<sub>Aug 2024 – Dec 2024 · Pune · Hybrid</sub>
 
-### 📄 Document Summarizer: A Machine Learning Approach to PDF Summarization
+- Built real-time **anomaly detection and fault prognostics** on multi-axis IoT sensors with ensemble models, cutting production halts and false alarms by **65%**
+- Forecast **remaining useful life** of equipment with LSTM, ARIMA and Prophet, fed by an FFT-based edge pipeline for vibration data
 
-**NLP · K-Means Clustering · NER · Hugging Face**
+###  Southern Command × Vishwakarma University · AI Student Intern
+<sub>Jan 2024 – Jun 2024</sub>
 
-* This research presents a novel AI framework for automated PDF summarization that addresses the challenge of efficiently processing large volumes of textual information.
-* The study explores K-Means clustering approach, Sentence Transformers, with new extractive summarization, and abstractive summarization methods to reduce document length by 70% while retaining essential semantic information.
-* The work demonstrates the potential of machine learning and NLP techniques for scalable document analysis and efficient knowledge extraction.
-* **Published in the Proceedings of ICSIAIML-25, Atlantis Press.**
-
-🔗 **DOI:** [10.2991/978-94-6463-948-3_50](https://doi.org/10.2991/978-94-6463-948-3_50)
-
-
-## 💼 Experience
-
-### 🏢 The Strelema  
-**AI/ML Intern**
-
-- Developed a GraphRAG pipeline modeling 3+ entity-relationship layers across political networks, fusing a knowledge graph with vector-based semantic retrieval to surface non-obvious connections for sentiment and policy analysis.
-- Engineered an LLM-powered evaluation & benchmarking system for AI calling workflows, defining 5+ validation metrics and regression tests to extract citizen sentiment toward elected officials and generate actionable policy insights.
-- Deployed a RAG-based internal chatbot over a real-time news vector database, applying chunking and embedding strategies across 2+ retrieval pipelines with Langfuse observability, enabling leadership to access context-aware briefings 3× faster.  
+- Built a secure **on-device AI inference** pipeline for a drone system on Raspberry Pi with a Hailo-8L accelerator
 
 ---
 
-### 🏢 WILO Mather and Platt Pumps  
-**Machine Learning Intern**
+## Latest Writing
 
-- Architected a real-time anomaly detection and fault prognostics system using multi-axis IoT sensors and ensemble ML models; isolated failure modes like mechanical looseness and rotor dynamics imbalances, slashing production halts and false alarms by 65%.
-- Implemented advanced time-series forecasting utilizing LSTMs, ARIMA, and Prophet to model asset degradation curves and predict Remaining Useful Life estimation (RUL) long before physical symptoms occurred.
-- Engineered an edge-AI data acquisition pipeline featuring digital signal processing (FFT) to extract high-frequency vibration signatures, enabling scalable, real-time predictive maintenance on industrial equipment.
-
----
-
-### 🏢 Southern Command, Vishwakarma University  
-**AI Student Intern**
-
-- Developed a secure AI inference pipeline for a defense-grade drone system  
-- Integrated Raspberry Pi with Hailo 8L AI accelerator for efficient edge deployment  
-- Bridged hardware and AI capabilities for mission-critical applications  
+<!-- BLOG-POST-LIST:START -->
+- [Your Model Passed Safety Evals. Then You Quantized the KV Cache.](https://medium.com/@vedant11734)
+- [RLVR: From Human Feedback to Verifiable Truth: How Modern LLMs Actually Learn to Reason](https://medium.com/@vedant11734)
+- [Mechanistic Interpretability: We Built the Most Powerful Minds in History. We Can't Read Them.](https://medium.com/@vedant11734)
+- [Graph Networks Frozen in Time Are Useless. Temporal Graph Networks Aren't.](https://medium.com/@vedant11734)
+<!-- BLOG-POST-LIST:END -->
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
-### Languages
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+**Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+**LLMs, RAG & Agents**<br/>
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-663399?style=for-the-badge&logoColor=white)
+![LangFlow](https://img.shields.io/badge/LangFlow-FF4B4B?style=for-the-badge&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+**ML & Deep Learning**<br/>
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Backend, Data & Deployment**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-
-### AI & LLM Tools
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangFlow](https://img.shields.io/badge/LangFlow-FF4B4B?style=for-the-badge&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-663399?style=for-the-badge&logoColor=white)
-
-### Databases
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## 📈 Contribution Activity
+##  Contribution Activity
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Vedantpandhare&theme=icegray&border_radius=10&card_width=496)](https://git.io/streak-stats)
+<!-- Streak card: public service, currently working -->
+[![GitHub Streak](https://streak-stats.demolab.com?user=VedantPandhare&theme=github-dark-blue&hide_border=true&border_radius=10&card_width=496)](https://github.com/VedantPandhare)
+
+<!-- Stats + contribution calendar + top languages: generated daily by .github/workflows/metrics.yml into this repo, so it can't go down -->
+<img src="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/main/github-metrics.svg" alt="VedantPandhare's GitHub metrics" />
 
 </div>
+
+---
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vedantpandhare&theme=react-dark&hide_border=true)
-
-</div>
-<div align="center">
-<a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=github&theme=graywhite&fontFamily=&preferLogin=false">
-    <img  alt="VedantPandhare's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/VedantPandhare?cardType=github&theme=graywhite&fontFamily=&preferLogin=false" />
-  </a>
-</div>
+**Working on LLMs, RAG or agents? Let's talk:** [vedant11734@gmail.com](mailto:vedant11734@gmail.com)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=vedantpandhare&color=0e75b6&style=flat-square)](https://github.com/VedantPandhare)
+
+</div>
