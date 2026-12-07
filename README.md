@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Vedant+Pandhare;AI+Engineer;LLMs+%C2%B7+RAG+%C2%B7+Agentic+AI;Research+%2B+Engineering" alt="Typing SVG" />
 
-### 
+###
 
 <p align="center">
   <a href="https://vedant.sparkstudio.co.in/"><img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -16,7 +16,7 @@
 
 ---
 
-##  About Me
+## 🎯 About Me
 
 ```python
 class VedantPandhare:
@@ -50,7 +50,7 @@ me.say_hi()
 
 ---
 
-##  Publications
+## 📄 Publications
 
 #### What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models
 <sub>arXiv 2026 · Corresponding author</sub>
@@ -156,27 +156,27 @@ Long PDFs take too long to read in law, research and business.
 
 ##  Experience
 
-###  The Strelema · AI Intern
+### 🏢 The Strelema · AI Intern
 <sub>Jul 2026 – Present · Pune · On-site</sub>
 
 - Built a **GraphRAG** pipeline that combines a knowledge graph with vector retrieval to map multi-entity relationships for sentiment and political analysis
 - Created an **LLM evaluation and benchmarking** pipeline for AI calling systems, with validation metrics and regression tests
 - Shipped a **RAG chatbot** over real-time news, monitored with **Langfuse** for retrieval and LLM quality
 
-###  Wilo Group · AI Intern
+### 🏢 Wilo Group · AI Intern
 <sub>Aug 2024 – Dec 2024 · Pune · Hybrid</sub>
 
 - Built real-time **anomaly detection and fault prognostics** on multi-axis IoT sensors with ensemble models, cutting production halts and false alarms by **65%**
 - Forecast **remaining useful life** of equipment with LSTM, ARIMA and Prophet, fed by an FFT-based edge pipeline for vibration data
 
-###  Southern Command × Vishwakarma University · AI Student Intern
+### 🏢 Southern Command × Vishwakarma University · AI Student Intern
 <sub>Jan 2024 – Jun 2024</sub>
 
 - Built a secure **on-device AI inference** pipeline for a drone system on Raspberry Pi with a Hailo-8L accelerator
 
 ---
 
-## Latest Writing
+##  Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Your Model Passed Safety Evals. Then You Quantized the KV Cache.](https://medium.com/@vedant11734)
@@ -187,7 +187,7 @@ Long PDFs take too long to read in law, research and business.
 
 ---
 
-##  Tech Stack
+## 💻 Tech Stack
 
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -228,15 +228,19 @@ Long PDFs take too long to read in law, research and business.
 
 ---
 
-##  Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
 <!-- Streak card: public service, currently working -->
 [![GitHub Streak](https://streak-stats.demolab.com?user=VedantPandhare&theme=github-dark-blue&hide_border=true&border_radius=10&card_width=496)](https://github.com/VedantPandhare)
 
-<!-- Stats + contribution calendar + top languages: generated daily by .github/workflows/metrics.yml into this repo, so it can't go down -->
-<img src="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/main/github-metrics.svg" alt="VedantPandhare's GitHub metrics" />
+<!-- Contribution snake: generated daily by .github/workflows/snake.yml into the "output" branch -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/github-snake.svg" />
+</picture>
 
 </div>
 
