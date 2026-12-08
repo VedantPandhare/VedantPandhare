@@ -38,7 +38,7 @@ me.say_hi()
 
 ---
 
-##  Featured Projects
+## Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -46,115 +46,64 @@ me.say_hi()
 | **[GradeU](https://github.com/piyushdhoka/GradeU)** | Personalized AI learning platform with structured theory and hands-on labs | TypeScript · AI |
 | **[Depth-Pruned SLM Recovery](https://github.com/piyushdhoka/depth-pruned-slm-recovery)** | What breaks when Transformer blocks are removed from small LLMs, and what healing brings back | PyTorch · Transformers · LoRA |
 | **[Language-Balanced Depth Pruning](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs)** | Does English-calibrated pruning hurt Hindi and Marathi? Multilingual block-influence pruning | PyTorch · Transformers |
-| **[Temporal Graph Model](https://github.com/VedantPandhare/Temporal-graph-model)** | Temporal graph network with per-node memory for evolving graphs | PyTorch |
+| **[Gullak](https://github.com/piyushdhoka/gullak)** *(Contributor)* | Turns bank SMS alerts from UPI and card payments into automatically sorted, totalled expenses | iOS · SMS Parsing *(update stack)* |
 
 ---
 
 ## 📄 Publications
 
-#### What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models
-<sub>arXiv 2026 · Corresponding author</sub>
+| Paper | Venue & Role | Links |
+|---|---|---|
+| **What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models** | `arXiv 2026`<br/><sub>Corresponding author</sub> | [![arXiv](https://img.shields.io/badge/arXiv-2611.00877-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.00877) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/piyushdhoka/depth-pruned-slm-recovery) |
+| **Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models** | `arXiv 2026`<br/><sub>First author</sub> | [![arXiv](https://img.shields.io/badge/arXiv-2610.21383-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.21383) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs) |
+| **Reverse-CAPTCHA Verification for Autonomous AI Agents: A Byte-Level Challenge Approach with Cryptographic Proof Tokens** | `IEEE ICUIS 2026`<br/><sub>Presented · Publication pending</sub> | [![Code](https://img.shields.io/badge/Code-Capgent-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/piyushdhoka/Capgent) |
+| **Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services** | `IEEE ICUIS 2026`<br/><sub>Presented · Publication pending</sub> | ![Status](https://img.shields.io/badge/IEEE-In%20Press-00629B?style=flat-square&logo=ieee&logoColor=white) |
+| **Automated Detection of Disc Degeneration in X-ray Images Using Deep Learning CNNs** | `ICAISI-25`<br/><sub>Peer-reviewed</sub> | [![DOI](https://img.shields.io/badge/DOI-Paper-0E75B6?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1201/9781003654049-50) |
+| **Document Summarizer: A Machine Learning Approach to PDF Summarization** | `ICSIAIML-25 · Atlantis Press`<br/><sub>Peer-reviewed</sub> | [![DOI](https://img.shields.io/badge/DOI-Paper-0E75B6?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.2991/978-94-6463-948-3_50) |
 
 <details>
-<summary>Read summary</summary>
+<summary><strong>📑 Key findings & paper summaries</strong></summary>
 <br/>
 
+**1. What Breaks and What Comes Back (arXiv 2026)**
 Depth pruning makes small LLMs faster and cheaper by removing whole Transformer blocks, but what does it actually break?
+- Pruned and healed **four instruction-tuned models (1.2–1.7B parameters)** and tracked **six capabilities**: structured output, function calling, instruction following, math, safety refusal and knowledge.
+- **Function calling and math collapse in every model**, and the order in which capabilities fail is highly consistent across model families.
+- *How* you heal matters: low-rank adapters on all blocks beat full fine-tuning of the last three blocks by **up to 0.18 mean retention**.
+- A budget planner driven by short pilot runs helps the weakest capability on some models, but simply healing longer with uniform training matches or beats it once pilot cost is counted.
 
-- Pruned and healed **four instruction-tuned models (1.2–1.7B parameters)** and tracked **six capabilities**: structured output, function calling, instruction following, math, safety refusal and knowledge
-- **Function calling and math collapse in every model**, and the order in which capabilities fail is highly consistent across model families
-- *How* you heal matters: low-rank adapters on all blocks beat full fine-tuning of the last three blocks by **up to 0.18 mean retention**
-- A budget planner driven by short pilot runs helps the weakest capability on some models, but simply healing longer with uniform training matches or beats it once pilot cost is counted
+**2. Calibration Language Shapes Block-Influence Pruning (arXiv 2026)**
+Pruning methods pick which layers to drop using a small calibration dataset, almost always in English—this paper asks what that does to other languages.
+- Evaluated **Qwen2.5-1.5B-Instruct, Llama-3.2-1B and Gemma-2-2B** on English, Hindi, Marathi and Tamil.
+- Late Transformer blocks show **20.7–55.5% higher Block Influence** for Hindi, Marathi and Tamil than for English, so English-only calibration undervalues them.
+- High rank correlation between languages still hides large differences in *which* blocks actually get pruned.
+- Language-balanced calibration (English + Hindi + Marathi, with Tamil held out) reduces damage for Qwen and Gemma, while **Llama is a counterexample**—calibration language must be validated per architecture and pruning budget.
 
-📎 [arXiv:2611.00877](https://arxiv.org/abs/2611.00877) · [Code](https://github.com/piyushdhoka/depth-pruned-slm-recovery)
-</details>
-
-#### Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models
-<sub>arXiv 2026 · First author</sub>
-
-<details>
-<summary>Read summary</summary>
-<br/>
-
-Pruning methods pick which layers to drop using a small "calibration" dataset, almost always in English. This paper asks what that does to other languages.
-
-- Evaluated **Qwen2.5-1.5B-Instruct, Llama-3.2-1B and Gemma-2-2B** on English, Hindi, Marathi and Tamil
-- Late Transformer blocks show **20.7–55.5% higher Block Influence** for Hindi, Marathi and Tamil than for English, so English-only calibration undervalues them
-- High rank correlation between languages still hides large differences in *which* blocks actually get pruned
-- Language-balanced calibration (English + Hindi + Marathi, with Tamil held out) reduces damage for Qwen and Gemma, but **Llama is a counterexample**
-- Takeaway: calibration language is part of the pruning algorithm and must be validated per architecture and pruning budget
-
-📎 [arXiv:2610.21383](https://arxiv.org/abs/2610.21383) · [Code](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs)
-</details>
-
-#### Reverse-CAPTCHA Verification for Autonomous AI Agents: A Byte-Level Challenge Approach with Cryptographic Proof Tokens
-<sub>ICUIS 2026 · IEEE · Presented, publication pending</sub>
-
-<details>
-<summary>Read summary</summary>
-<br/>
-
-CAPTCHAs were built to keep bots out. As autonomous AI agents start browsing and calling APIs for people, services need the opposite: a way to let *trusted* agents in.
-
-- Proposes a **reverse-CAPTCHA**: byte-level challenges built for AI agents to solve
-- Agents that pass receive **cryptographic proof tokens** that services can verify on later requests
-- Implemented as **[Capgent](https://github.com/piyushdhoka/Capgent)**
+**3. Reverse-CAPTCHA Verification for Autonomous AI Agents (IEEE ICUIS 2026)**
+As autonomous AI agents browse and call APIs, services need a way to let *trusted* agents in rather than just keeping bots out.
+- Proposes a **reverse-CAPTCHA**: byte-level challenges built for AI agents to solve.
+- Agents that pass receive **cryptographic proof tokens** that services can verify on later requests (implemented as **[Capgent](https://github.com/piyushdhoka/Capgent)**).
 <!-- Add 1–2 results: verification latency, attack resistance, etc. -->
 
-📎 6th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS 2026)
-</details>
-
-#### Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services
-<sub>ICUIS 2026 · IEEE · Presented, publication pending</sub>
-
-<details>
-<summary>Read summary</summary>
-<br/>
-
-Running forensic tools on a compromised server can change the very evidence you are trying to collect.
-
-- Runs forensic tooling **remotely over NFS**, so nothing is installed on or written to the compromised host
-- Stores collected evidence in **WORM (write-once, read-many) storage** to keep it tamper-proof
-- Designed for incident response on **enterprise web services**
+**4. Zero-Contamination Incident Response (IEEE ICUIS 2026)**
+Running forensic tools on a compromised server can alter the very evidence being collected.
+- Runs forensic tooling **remotely over NFS**, so nothing is installed on or written to the compromised host.
+- Stores collected evidence in **WORM (write-once, read-many) storage** to keep it tamper-proof for **enterprise web services**.
 <!-- These bullets are written from the title; check them against the paper and add 1–2 results -->
 
-📎 6th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS 2026)
-</details>
+**5. Automated Detection of Disc Degeneration in X-ray Images (ICAISI-25)**
+- Built a CNN pipeline (CNN · YOLOv8 · OpenCV) to detect and classify intervertebral disc degeneration, including **disc-space narrowing and osteophyte formation**.
+- Trained and evaluated on **10,075 annotated spinal X-ray images** for faster, more consistent radiographic assessment.
 
-#### Automated Detection of Disc Degeneration in X-ray Images Using Deep Learning CNNs
-<sub>ICAISI-25 · Peer-reviewed</sub>
+**6. Document Summarizer: A Machine Learning Approach to PDF Summarization (ICSIAIML-25)**
+- Hybrid pipeline using **K-Means clustering over Sentence-Transformer embeddings** to select representative sentences, followed by abstractive summarization.
+- Cuts document length by **~70%** while preserving core meaning.
 
-<details>
-<summary>Read summary</summary>
-<br/>
-
-Reading spinal X-rays for disc degeneration is slow and subjective.
-
-- Built a CNN pipeline that detects and classifies intervertebral disc degeneration, including **disc-space narrowing and osteophyte formation**
-- Trained and evaluated on **10,075 annotated spinal X-ray images** (CNN · YOLOv8 · OpenCV)
-- Aims at faster, more consistent radiographic assessment
-
-📎 [DOI: 10.1201/9781003654049-50](https://doi.org/10.1201/9781003654049-50)
-</details>
-
-#### Document Summarizer: A Machine Learning Approach to PDF Summarization
-<sub>ICSIAIML-25 · Atlantis Press · Peer-reviewed</sub>
-
-<details>
-<summary>Read summary</summary>
-<br/>
-
-Long PDFs take too long to read in law, research and business.
-
-- Hybrid pipeline: **K-Means clustering over Sentence-Transformer embeddings** picks representative sentences, then abstractive summarization rewrites them
-- Cuts document length by **~70%** while keeping the key meaning
-
-📎 [DOI: 10.2991/978-94-6463-948-3_50](https://doi.org/10.2991/978-94-6463-948-3_50)
 </details>
 
 ---
 
-##  Experience
+## Experience
 
 ### 🏢 The Strelema · AI Intern
 <sub>Jul 2026 – Present · Pune · On-site</sub>
