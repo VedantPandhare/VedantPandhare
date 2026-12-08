@@ -128,10 +128,10 @@ Running forensic tools on a compromised server can alter the very evidence being
 ##  Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Your Model Passed Safety Evals. Then You Quantized the KV Cache.](https://medium.com/@vedant11734)
-- [RLVR: From Human Feedback to Verifiable Truth: How Modern LLMs Actually Learn to Reason](https://medium.com/@vedant11734)
-- [Mechanistic Interpretability: We Built the Most Powerful Minds in History. We Can't Read Them.](https://medium.com/@vedant11734)
-- [Graph Networks Frozen in Time Are Useless. Temporal Graph Networks Aren't.](https://medium.com/@vedant11734)
+- [Your Model Passed Safety Evals. Then You Quantized the KV Cache.](https://pub.towardsai.net/your-model-passed-safety-evals-then-you-quantized-the-kv-cache-042d42619b61?source=rss-579e29a132a8------2)
+- [RLVR: From Human Feedback to Verifiable Truth: How Modern LLMs Actually Learn to Reason](https://pub.towardsai.net/rlvr-from-human-feedback-to-verifiable-truth-how-modern-llms-actually-learn-to-reason-6fa7b2411636?source=rss-579e29a132a8------2)
+- [Mechanistic Interpretability: We Built the Most Powerful Minds in History. We Can&#39;t Read Them.](https://pub.towardsai.net/mechanistic-interpretability-we-built-the-most-powerful-minds-in-history-we-cant-read-them-72dc3c4bbce0?source=rss-579e29a132a8------2)
+- [The Cognitive Singularity: What Happens When Machines Outlearn Humans at Reasoning?](https://pub.towardsai.net/the-cognitive-singularity-what-happens-when-machines-outlearn-humans-at-reasoning-20e5e6b91e33?source=rss-579e29a132a8------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
