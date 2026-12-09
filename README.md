@@ -46,7 +46,7 @@ me.say_hi()
 | **[GradeU](https://github.com/piyushdhoka/GradeU)** | Personalized AI learning platform with structured theory and hands-on labs | TypeScript · AI |
 | **[Depth-Pruned SLM Recovery](https://github.com/piyushdhoka/depth-pruned-slm-recovery)** | What breaks when Transformer blocks are removed from small LLMs, and what healing brings back | PyTorch · Transformers · LoRA |
 | **[Language-Balanced Depth Pruning](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs)** | Does English-calibrated pruning hurt Hindi and Marathi? Multilingual block-influence pruning | PyTorch · Transformers |
-| **[Gullak](https://github.com/piyushdhoka/gullak)** *(Contributor)* | Turns bank SMS alerts from UPI and card payments into automatically sorted, totalled expenses | iOS · SMS Parsing *(update stack)* |
+| **[Gullak](https://github.com/piyushdhoka/gullak)** | Turns bank SMS alerts from UPI and card payments into automatically sorted, totalled expenses | iOS · SMS Parsing *(update stack)* |
 
 ---
 
