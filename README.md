@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Vedant+Pandhare;AI+Engineer;LLMs+%C2%B7+RAG+%C2%B7+Agentic+AI;Research+%2B+Engineering" alt="Typing SVG" />
+<img src="assets/banner.svg" alt="Vedant Pandhare: AI Engineer and Researcher" width="100%" />
 
 ###
 
