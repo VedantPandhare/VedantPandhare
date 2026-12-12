@@ -184,12 +184,8 @@ Running forensic tools on a compromised server can alter the very evidence being
 <!-- Streak card: public service, currently working -->
 [![GitHub Streak](https://streak-stats.demolab.com?user=VedantPandhare&theme=github-dark-blue&hide_border=true&border_radius=10&card_width=496)](https://github.com/VedantPandhare)
 
-<!-- Contribution snake: generated daily by .github/workflows/snake.yml into the "output" branch -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/github-snake.svg" />
-</picture>
+<!-- Contribution network: generated daily by .github/workflows/contribution-network.yml into the "output" branch -->
+<img alt="Contribution network" src="https://raw.githubusercontent.com/VedantPandhare/VedantPandhare/output/neural-contributions.svg" width="100%" />
 
 </div>
 

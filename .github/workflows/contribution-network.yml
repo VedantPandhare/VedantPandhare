@@ -1,0 +1,28 @@
+name: Contribution network
+
+on:
+  schedule: [{ cron: "0 0 * * *" }]   # daily, 5:30 AM IST
+  workflow_dispatch:
+  push: { branches: ["main"] }
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render contribution network SVG
+        run: python3 scripts/neural_contributions.py --user "${{ github.repository_owner }}" --out dist/neural-contributions.svg
+        env:
+          # METRICS_TOKEN (personal token) includes private contributions; GITHUB_TOKEN is the fallback.
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
