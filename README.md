@@ -56,8 +56,8 @@ me.say_hi()
 |---|---|---|
 | **What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models** | `arXiv 2026`<br/><sub>Corresponding author</sub> | [![arXiv](https://img.shields.io/badge/arXiv-2611.00877-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.00877) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/piyushdhoka/depth-pruned-slm-recovery) |
 | **Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models** | `arXiv 2026`<br/><sub>First author</sub> | [![arXiv](https://img.shields.io/badge/arXiv-2610.21383-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.21383) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VedantPandhare/Language-Balanced-Depth-Pruning-of-Small-Multilingual-LLMs) |
-| **Reverse-CAPTCHA Verification for Autonomous AI Agents: A Byte-Level Challenge Approach with Cryptographic Proof Tokens** | `IEEE ICUIS 2026`<br/><sub>Presented · Publication pending</sub> | [![Code](https://img.shields.io/badge/Code-Capgent-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/piyushdhoka/Capgent) |
-| **Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services** | `IEEE ICUIS 2026`<br/><sub>Presented · Publication pending</sub> | ![Status](https://img.shields.io/badge/IEEE-In%20Press-00629B?style=flat-square&logo=ieee&logoColor=white) |
+| **Reverse-CAPTCHA for AI Agents: Rethinking Verification Through Byte-Level Challenges and Cryptographic Proof Tokens** | `IEEE ICUIS 2026`<br/><sub>First author</sub> | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11791186) [![Code](https://img.shields.io/badge/Code-Capgent-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/piyushdhoka/Capgent) |
+| **Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services** | `IEEE ICUIS 2026`<br/><sub>Co-author</sub> | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11790552) |
 | **Automated Detection of Disc Degeneration in X-ray Images Using Deep Learning CNNs** | `ICAISI-25`<br/><sub>Peer-reviewed</sub> | [![DOI](https://img.shields.io/badge/DOI-Paper-0E75B6?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1201/9781003654049-50) |
 | **Document Summarizer: A Machine Learning Approach to PDF Summarization** | `ICSIAIML-25 · Atlantis Press`<br/><sub>Peer-reviewed</sub> | [![DOI](https://img.shields.io/badge/DOI-Paper-0E75B6?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.2991/978-94-6463-948-3_50) |
 
@@ -79,17 +79,17 @@ Pruning methods pick which layers to drop using a small calibration dataset, alm
 - High rank correlation between languages still hides large differences in *which* blocks actually get pruned.
 - Language-balanced calibration (English + Hindi + Marathi, with Tamil held out) reduces damage for Qwen and Gemma, while **Llama is a counterexample**—calibration language must be validated per architecture and pruning budget.
 
-**3. Reverse-CAPTCHA Verification for Autonomous AI Agents (IEEE ICUIS 2026)**
+**3. Reverse-CAPTCHA for AI Agents (IEEE ICUIS 2026)**
 As autonomous AI agents browse and call APIs, services need a way to let *trusted* agents in rather than just keeping bots out.
 - Proposes a **reverse-CAPTCHA**: byte-level challenges built for AI agents to solve.
 - Agents that pass receive **cryptographic proof tokens** that services can verify on later requests (implemented as **[Capgent](https://github.com/piyushdhoka/Capgent)**).
-<!-- Add 1–2 results: verification latency, attack resistance, etc. -->
+- Tested on **ten leading LLMs over 800 runs**, with a **99% aggregate solve rate** and mean latencies from 842 ms to 24.6 s.
 
 **4. Zero-Contamination Incident Response (IEEE ICUIS 2026)**
 Running forensic tools on a compromised server can alter the very evidence being collected.
-- Runs forensic tooling **remotely over NFS**, so nothing is installed on or written to the compromised host.
+- Streams forensic tools **over NFS straight into memory**, leaving no footprint on the compromised host's disk.
 - Stores collected evidence in **WORM (write-once, read-many) storage** to keep it tamper-proof for **enterprise web services**.
-<!-- These bullets are written from the title; check them against the paper and add 1–2 results -->
+- Tested on a **live banking application**: detected both EICAR malware test files and collected **97.4 MB of evidence**.
 
 **5. Automated Detection of Disc Degeneration in X-ray Images (ICAISI-25)**
 - Built a CNN pipeline (CNN · YOLOv8 · OpenCV) to detect and classify intervertebral disc degeneration, including **disc-space narrowing and osteophyte formation**.
